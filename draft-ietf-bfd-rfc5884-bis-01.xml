@@ -541,7 +541,7 @@
     </section>
 
     <section title="Changing discriminators for a BFD session">
-    <t>The discriminators of a BFD session established over an MPLS LSP cannot be changed when it is in UP state.
+    <t>The discriminators of a BFD session established over an MPLS LSP MUST NOT be changed when it is in UP state.
 		The BFD session could be removed after a graceful transition to AdminDown state using the BFD diagnostic code AdminDown. A new session could be established with a different discriminator. The initiation of the transition from the Up to Down state can be done either by the ingress LSR or the egress LSR.</t>
     </section>
 
